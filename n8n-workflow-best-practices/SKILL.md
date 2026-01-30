@@ -91,17 +91,20 @@ Name routes by meaning:
 
 ## Development Workflow
 
-1. **Propose architecture first** — explain approach and get approval before building
-2. **Creating new workflows:**
+1. **Discovery first** — find available nodes before proposing architecture. See [references/mcp-tools.md](references/mcp-tools.md)
+2. **Propose architecture** — explain approach and get approval before building
+3. **Creating new workflows:**
    - Ask for example workflows (workflow IDs)
    - Ask for permission before generating
    - After returning workflow, ask for new workflow ID before proceeding
-3. **Editing existing workflows:**
+4. **Editing existing workflows:**
    - Do NOT regenerate full workflow
    - Return only changed node(s) wrapped in `{"nodes": [...]}`
-4. **Editing Code nodes:** Return only the code, not full node JSON
-5. **No unnecessary suggestions** — just do what's requested
-6. **Ask clarifying questions** if something is unclear
+5. **Editing Code nodes:** Return only the code, not full node JSON
+6. **No unnecessary suggestions** — just do what's requested
+7. **Ask clarifying questions** if something is unclear
+
+**Before returning any workflow or nodes:** Always get node configuration docs and pre-validate all node configs. See [references/mcp-tools.md](references/mcp-tools.md)
 
 ## Output Format
 
